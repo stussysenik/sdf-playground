@@ -1,0 +1,114 @@
+.root {
+  height: 100dvh;
+  display: flex;
+  overflow: hidden;
+  border: 1px solid var(--color-ink);
+}
+
+.sidebar {
+  flex-shrink: 0;
+  border-right: 1px solid var(--color-ink);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  will-change: width;
+  background: var(--color-paper);
+}
+
+.sidebarTop {
+  padding: var(--space-6);
+  border-bottom: 1px solid var(--color-subtle);
+  flex-shrink: 0;
+}
+
+.logoMark {
+  font-weight: 900;
+  font-size: var(--text-xl);
+  font-family: var(--font-mono);
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-4) 0;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-6);
+  cursor: pointer;
+  color: var(--color-mid);
+  white-space: nowrap;
+  transition: color 150ms, background 150ms;
+
+  &:hover {
+    color: var(--color-ink);
+    background: oklch(94% 0 0);
+  }
+}
+
+.icon {
+  font-size: 18px;
+  flex-shrink: 0;
+  width: 20px;
+  text-align: center;
+}
+
+.menuLabel {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.main {
+  flex: 1;
+  overflow: auto;
+  padding: var(--space-12);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.mainHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.title {
+  font-size: var(--text-3xl);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 0.9;
+}
+
+.body {
+  font-size: var(--text-md);
+  color: var(--color-mid);
+  max-width: 56ch;
+  line-height: 1.6;
+  strong { color: var(--color-ink); }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: var(--space-4);
+  max-width: 700px;
+}
+
+.contentCard {
+  border: 1px solid var(--color-subtle);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  transition: border-color 150ms;
+  &:hover { border-color: var(--color-ink); }
+  strong { font-size: var(--text-md); font-weight: 700; }
+}

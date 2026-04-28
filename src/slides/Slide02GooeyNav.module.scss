@@ -1,0 +1,109 @@
+.root {
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-12);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  max-width: 900px;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.title {
+  font-size: var(--text-3xl);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 0.9;
+}
+
+.desc {
+  font-size: var(--text-md);
+  color: var(--color-mid);
+  max-width: 480px;
+}
+
+//  ─── React nav ───────────────────────────────────────────────
+.navWrap {
+  border-top: 1px solid var(--color-ink);
+  border-bottom: 1px solid var(--color-ink);
+  padding: var(--space-4) 0;
+}
+
+.nav { width: 100%; }
+
+.navList {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  list-style: none;
+  overflow: visible;
+}
+
+.navItem {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  padding: var(--space-2) var(--space-4);
+  cursor: pointer;
+  white-space: nowrap;
+  will-change: transform;
+  border: 1px solid transparent;
+  transition: border-color 200ms;
+
+  &:hover {
+    border-color: var(--color-ink);
+  }
+}
+
+// ─── Blob section ────────────────────────────────────────────
+.blobSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.blobWrap {
+  // The magic: blur + contrast on a dark background creates SDF-like goo
+  filter: blur(8px) contrast(25);
+  background: transparent;
+  padding: var(--space-4) 0;
+}
+
+.blobContainer {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.blobItem {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  padding: var(--space-2) var(--space-6);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 200ms;
+  white-space: nowrap;
+
+  &:hover {
+    transform: scale(1.12);
+  }
+}
+
+.note {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-mid);
+}

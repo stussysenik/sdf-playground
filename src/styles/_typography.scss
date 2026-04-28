@@ -1,0 +1,40 @@
+// Typography — Google Fonts + fluid scale
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap');
+
+// Fluid type scale (clamp, ratio 1.25)
+:root {
+  --text-xs:  clamp(0.64rem,  0.6vw + 0.4rem, 0.75rem);
+  --text-sm:  clamp(0.8rem,   0.7vw + 0.5rem, 0.875rem);
+  --text-md:  clamp(1rem,     1vw   + 0.5rem, 1.125rem);
+  --text-lg:  clamp(1.25rem,  1.5vw + 0.5rem, 1.5rem);
+  --text-xl:  clamp(1.56rem,  2vw   + 0.5rem, 2rem);
+  --text-2xl: clamp(1.95rem,  3vw   + 0.5rem, 3rem);
+  --text-3xl: clamp(2.44rem,  4vw   + 0.5rem, 4.5rem);
+  --text-4xl: clamp(3.05rem,  6vw   + 0.5rem, 7rem);
+}
+
+.text-xs  { font-size: var(--text-xs); }
+.text-sm  { font-size: var(--text-sm); }
+.text-md  { font-size: var(--text-md); }
+.text-lg  { font-size: var(--text-lg); }
+.text-xl  { font-size: var(--text-xl); }
+.text-2xl { font-size: var(--text-2xl); }
+.text-3xl { font-size: var(--text-3xl); }
+.text-4xl { font-size: var(--text-4xl); }
+
+.font-light  { font-weight: 300; }
+.font-normal { font-weight: 400; }
+.font-medium { font-weight: 500; }
+.font-semi   { font-weight: 600; }
+.font-bold   { font-weight: 700; }
+.font-black  { font-weight: 900; }
+
+.font-mono { font-family: var(--font-mono); }
+
+.tracking-tight  { letter-spacing: -0.04em; }
+.tracking-normal { letter-spacing:  0em; }
+.tracking-wide   { letter-spacing:  0.08em; }
+.tracking-ultra  { letter-spacing:  0.25em; }
+
+.uppercase { text-transform: uppercase; }
